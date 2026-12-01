@@ -391,6 +391,7 @@ if [[ $(uname -s) == "Darwin" ]]; then
   alias restart='sudo shutdown -r now'
   alias chrome='open -a "Google Chrome"'
   alias olh='open http://localhost:8080/'
+  alias love="/Applications/love.app/Contents/MacOS/love"
 fi
 alias -g DN="&>/dev/null"
 alias -g DNA="&>/dev/null &"
