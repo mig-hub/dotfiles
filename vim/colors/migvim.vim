@@ -36,7 +36,7 @@ highlight Type ctermfg=3
 highlight Directory ctermfg=4
 highlight Visual ctermfg=NONE ctermbg=NONE cterm=inverse
 highlight Search ctermfg=0 ctermbg=11
-highlight Special ctermfg=6
+highlight Special ctermfg=3
 
 " Tabs
 
@@ -59,13 +59,12 @@ highlight DiffText ctermfg=0 ctermbg=11 cterm=bold
 
 " Filetype specific
 
-highlight link htmlTag Comment
-highlight link htmlEndTag Comment
-highlight link htmlTagN Comment
+highlight @keyword.import.javascript ctermfg=1
 
-highlight link cssBraces Comment
-
-highlight link svelteBrace Comment
+highlight link htmlTag Normal
+highlight link htmlEndTag Normal
+highlight link htmlTagN Normal
+highlight link @tag.delimiter.svelte Normal
 
 highlight link vueSurroundingTag Comment
 
